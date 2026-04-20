@@ -1,0 +1,13 @@
+/.vscode
+*.o
+*.obj
+*.a
+*.so
+*.dll
+*.exe
+
+# Executáveis compilados (sem extensão)
+doubly-linked-list
+linked-list
+queueE
+/stack/stack
